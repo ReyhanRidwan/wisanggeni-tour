@@ -1,0 +1,8 @@
+{
+  "name": "Wisanggeni Tour",
+  "description": "A highly polished, modern travel agency landing page for Wisanggeni Tour, helping visitors explore and book the perfect travel experience across Indonesia and international destinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
